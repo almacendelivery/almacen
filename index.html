@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Almacén de comidas | Menú Casero</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            background-color: #fce4d6; 
+        }
+        header {
+            background: #fff;
+            padding: 5px 0; 
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        .logo {
+            width: 350px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+        .container {
+            max-width: 900px; /* Aumenté un poco el ancho máximo para que entren mejor */
+            margin: 0 auto;
+            padding: 10px;
+        }
+        .section {
+            background-color: #ffffff;
+            margin-bottom: 1rem;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        h2 { margin: 5px 0; }
+        p { margin: 5px 0 15px 0; }
+
+        /* AJUSTE PARA LAS 3 FOTOS JUNTAS */
+        .galeria-fotos {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: nowrap; /* ESTO FUERZA A QUE NO BAJEN */
+            margin-top: 15px;
+            overflow: hidden; 
+        }
+        .foto-plato {
+            width: 30%; /* Ahora ocupan un tercio cada una */
+            max-width: 250px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .btn {
+            display: block; 
+            max-width: 300px;
+            margin: 8px auto; 
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            color: white;
+            font-size: 0.9rem;
+        }
+        .btn-canal { background-color: #8e44ad; }
+        .btn-pedidos { background-color: #2c3e50; }
+        .btn-llamada { background-color: #3498db; }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.8rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="fotologo.jpg" alt="Logo Almacén de comidas" class="logo">
+    </header>
+
+    <div class="container">
+        
+        <section class="section">
+            <h2>Haz tu pedido ahora</h2>
+            <p>Elige tu opción favorita y disfruta del mejor sabor.</p>
+            
+            <a href="https://whatsapp.com/channel/0029Vb7ERjP7tkizajXk6J46" class="btn btn-canal" target="_blank">Canal de Novedades y Descuentos</a>
+            <a href="https://agilpedido.com/almacendecomidasdelivery" class="btn btn-pedidos" target="_blank">Ver Menú de Pedidos</a>
+            <a href="tel:1138137183" class="btn btn-llamada">Llamar al Almacén</a>
+        </section>
+
+        <section class="section">
+            <h2>Comida casera, directo a tu mesa</h2>
+            <p>Ingredientes frescos y mucho amor.</p>
+            
+            <div class="galeria-fotos">
+                <img src="fotoplato.jpg" alt="Plato 1" class="foto-plato">
+                <img src="foto2.jpg" alt="Plato 2" class="foto-plato">
+                <img src="foto3.jpg" alt="Plato 3" class="foto-plato">
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Almacén de comidas - Argentina</p>
+    </footer>
+
+</body>
+</html>
